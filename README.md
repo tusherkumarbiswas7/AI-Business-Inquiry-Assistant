@@ -8,9 +8,8 @@ A hybrid n8n automation workflow that validates incoming customer inquiries (in 
 
 1. **Form Submission (`On form submission`):** Collects customer details (`Name`, `Contact`, and `Message`).
 2. **Rule-Based Validation (`IF`):** Checks that `Name` is not empty and `Message` is at least 10 characters long. Invalid submissions are routed directly to Telegram (`Invalid inquiry`) without calling the AI.
-3. **AI Classification (`AI Agent` + `Structured Output Parser`):** Uses `system-prompt.txt` with prompt injection protection (`<customer_message>` tags) to classify `category`, set `priority`, write a 1-line Bangla `summary` and generate a polite Bangla `suggested_reply`.
-4. **Delivery & Logging (`Telegram` & `Google Sheets`):** Sends formatted inquiry alerts to Telegram (prefixing `URGENT` when `priority` is `high`) and saves valid inquiries to Google Sheets.
-
+3. **AI Classification (`AI Agent` + `Structured Output Parser`):** Uses `ai agent system prompt.txt` with prompt injection protection (`<customer_message>` tags) to classify `category`, set `priority`, write a 1-line Bangla `summary` and generate a polite Bangla `suggested_reply`.
+4. **Delivery & Logging (`Telegram`):** Sends formatted inquiry alerts to Telegram (prefixing `URGENT` when `priority` is `high`)
 ## Tech Stack
 
 - **Workflow Automation:** n8n
