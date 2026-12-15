@@ -17,8 +17,8 @@ A hybrid n8n automation workflow that validates incoming customer inquiries (in 
 - **Notifications & Storage:** Telegram Bot
 ## Files in This Repository
 
-- `workflow.json` — Exported n8n workflow (credentials removed).
-- `system-prompt.txt` — Prompt instructions, output rules and prompt injection guardrails used by the AI Agent.
+- `AI Business Inquiry Assistant.json` — Exported n8n workflow (credentials removed).
+- `ai agent system prompt.txt` — Prompt instructions, output rules and prompt injection guardrails used by the AI Agent.
 
 ## Note
 
