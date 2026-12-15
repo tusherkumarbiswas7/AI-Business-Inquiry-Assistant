@@ -24,3 +24,5 @@ A hybrid n8n automation workflow that validates incoming customer inquiries (in 
 ## Note
 
 This project was built to practice hybrid AI workflow automation in n8n, combining deterministic rule-based validation with LLM reasoning and prompt injection defense. Credentials and API keys are not included in the exported workflow JSON.
+
+![Workflow Preview](AI-Business-Inquiry-Assistant.png)
