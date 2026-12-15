@@ -1,4 +1,6 @@
-# Customer Inquiry Automation — Rahim's Online Shop (n8n)
+# Customer Inquiry Automation (n8n)
+
+here — (Rahim's Online Shop) is only for demo project.
 
 A hybrid n8n automation workflow that validates incoming customer inquiries (in Bangla, Banglish, and English), classifies them using an AI Agent with structured JSON output, logs valid inquiries to Google Sheets and sends instant alerts via Telegram.
 
